@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجموعه سوالات و جواب‌های امتحان علم مواد</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8edf5 100%);
+            color: #2c3e50;
+            line-height: 1.9;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .page {
+            padding: 50px 60px;
+            border-bottom: 1px solid #eaeef2;
+        }
+
+        .page:last-child {
+            border-bottom: none;
+        }
+
+        .header-info {
+            text-align: left;
+            color: #6c7a89;
+            font-size: 0.9rem;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #4a90e2;
+            margin-bottom: 30px;
+        }
+
+        .main-title {
+            text-align: center;
+            color: #1a5490;
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 40px 0 10px;
+            padding-bottom: 15px;
+            position: relative;
+        }
+
+        .main-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #4a90e2, #357abd);
+            border-radius: 2px;
+        }
+
+        .author {
+            text-align: center;
+            color: #6c7a89;
+            font-size: 0.95rem;
+            margin-bottom: 40px;
+        }
+
+        .question-box {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border: 2px solid #4a90e2;
+            border-radius: 12px;
+            padding: 18px 25px;
+            margin: 35px 0 20px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #1a5490;
+            box-shadow: 0 4px 12px rgba(74, 144, 226, 0.15);
+        }
+
+        .section-header {
+            color: #1a5490;
+            font-weight: 700;
+            font-size: 1.15rem;
+            margin: 25px 0 12px;
+            padding-right: 15px;
+            border-right: 4px solid #4a90e2;
+        }
+
+        .definition {
+            color: #2e7d32;
+            font-weight: 600;
+            margin: 15px 0 10px;
+            font-size: 1.05rem;
+        }
+
+        .definition-en {
+            color: #558b2f;
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .content {
+            text-align: justify;
+            margin: 10px 0;
+            color: #34495e;
+        }
+
+        .sub-item {
+            margin: 12px 0;
+            padding-right: 25px;
+            position: relative;
+        }
+
+        .sub-item::before {
+            content: '●';
+            position: absolute;
+            right: 0;
+            top: 0;
+            color: #4a90e2;
+            font-size: 1.2rem;
+        }
+
+        .example {
+            color: #c62828;
+            font-weight: 500;
+            margin-top: 8px;
+        }
+
+        .example::before {
+            content: '📌 ';
+        }
+
+        .important-note {
+            color: #d32f2f;
+            font-weight: 500;
+            margin: 10px 0;
+            padding: 8px 15px;
+            background: #ffebee;
+            border-radius: 8px;
+            border-right: 3px solid #d32f2f;
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #b0bec5, transparent);
+            margin: 35px 0;
+        }
+
+        .congrats-box {
+            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+            border: 2px solid #ff9800;
+            border-radius: 16px;
+            padding: 30px;
+            margin: 40px 0 20px;
+            text-align: center;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #e65100;
+            box-shadow: 0 6px 20px rgba(255, 152, 0, 0.2);
+        }
+
+        .congrats-box .emoji {
+            font-size: 2.5rem;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .signature {
+            text-align: center;
+            color: #6c7a89;
+            font-style: italic;
+            margin-top: 30px;
+            font-size: 1rem;
+        }
+
+        ol.ordered-list {
+            padding-right: 25px;
+            margin: 10px 0;
+        }
+
+        ol.ordered-list li {
+            margin: 8px 0;
+        }
+
+        .formula {
+            background: #f5f5f5;
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            display: inline-block;
+            margin: 5px 0;
+            color: #1a5490;
+            font-weight: 600;
+        }
+
+        .conclusion {
+            color: #2e7d32;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-align: center;
+            margin-top: 15px;
+            padding: 10px;
+            background: #e8f5e9;
+            border-radius: 8px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .page {
+                page-break-after: always;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page {
+                padding: 30px 20px;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- صفحه ۱ -->
+        <div class="page">
+            <div class="header-info">فربدن آقا ابراهیمی سامانی &nbsp;&nbsp;&nbsp; 40370204</div>
+            
+            <h1 class="main-title">مجموعه سوالات و جواب‌های امتحان علم مواد</h1>
+            <p class="author">فربدن آقا ابراهیمی سامانی | 40370204</p>
+            
+            <div class="question-box">
+                سوال ۱ - <span style="color:#1a5490">مهندسین ویژه</span> مواد مهندسی چیست؟
+            </div>
+            
+            <p class="definition">تعریف <span class="definition-en">مواد مهندسی:</span></p>
+            <p class="content">مهندسین ویژه مواد مهندسی ای است که غیرقابل‌دست‌یابی باشد، زیرا برای ذات دانسته باشد.</p>
+            <p class="content">مثال: پوست گاو زده مهندسی نیست! اما پوست گاو <strong>مزد</strong> مهندسی است.</p>
+            
+            <div class="question-box">
+                سوال ۲ - انواع مواد مهندسی را با خواص آن‌ها ذکر کنید.
+            </div>
+            
+            <p class="content">انواع مواد:</p>
+            <p class="sub-item">۱- <strong>فلزات:</strong></p>
+            <p class="content" style="padding-right: 30px;">استحکام نسبتاً بالا، شکل‌پذیری بالا، رسانای حرارت و الکتریسیته، دارای پیوند فلزی.</p>
+            <p class="example">مثال: آهنی، مس، آلومینیوم</p>
+            
+            <p class="sub-item">۲- <strong>سرامیک‌ها:</strong></p>
+            <p class="content" style="padding-right: 30px;">استحکام فشاری بیشتر از کششی، مقاوم در برابر حرارت و مواد شیمیایی، در برابر ضربه و شوک حرارتی ضعیف. ترکیب فلز و غیرفلز، سخت و زرد.</p>
+            <p class="example">مثال: شیشه، آلومینا</p>
+            
+            <p class="sub-item">۳- <strong>پلیمرها:</strong></p>
+            <p class="content" style="padding-right: 30px;">پایین، نقطه ذوب پایین، شکل‌پذیری مناسب، مقاومت به خوردگی بالا، در برابر اشعه UV تضعیف می‌شوند.</p>
+            <p class="example">مثال: لاستیک، پلاستیک</p>
+            
+            <p class="sub-item">۴- <strong>کامپوزیت‌ها:</strong></p>
+            <p class="content" style="padding-right: 30px;">ترکیبی از مواد مختلف برای بهبودگیری از خواص متعدد که از یک ماده خالی قابل حصول نیست.</p>
+            <p class="example">مثال: فایبرگلاس (استحکام بالا + وزن کم)</p>
+            
+            <div class="question-box">
+                سوال ۳ - تفاوت مواد کریستالی و آمورف چیست؟
+            </div>
+            
+            <p class="content">تفاوت اصلی در مواد جامد:</p>
+            
+            <p class="sub-item"><strong>مواد کریستالی:</strong></p>
+            <p class="content" style="padding-right: 30px;">موادی که اتم‌های آن‌ها در یک آرایش منظم و تکرارشونده در فواصل طولانی کنار هم قرار گرفته‌اند.</p>
+            <p class="example">مثال: اکثر فلزات مانند آهن و مس</p>
+            
+            <p class="sub-item"><strong>مواد آمورف:</strong></p>
+            <p class="content" style="padding-right: 30px;">موادی که اتم‌های آن‌ها به ترتیب هستند و آرایش منظم و تکرارشونده ندارند.</p>
+            <p class="example">مثال: شیشه و برخی پلیمرها</p>
+            
+            <p class="definition" style="text-align:center; margin-top:20px;">تفاوت اصلی:</p>
+            <p class="content" style="text-align:center; color:#c62828; font-weight:600;">کریستالی: نظم بلندمدت دارد، دمای ذوب مشخص دارد، خواص در جهات مختلف متفاوت است.</p>
+            <p class="content" style="text-align:center; color:#c62828; font-weight:600;">آمورف: نظم بلندمدت ندارد، دمای ذوب مشخص ندارد و در یک بازه دما نرم می‌شود. خواص در همه جهات یکسان است.</p>
+        </div>
+        
+        <!-- صفحه ۲ -->
+        <div class="page">
+            <div class="header-info">فربدن آقا ابراهیمی سامانی &nbsp;&nbsp;&nbsp; 40370204</div>
+            
+            <div class="divider"></div>
+            
+            <div class="question-box">
+                سوال ۴ - مواد تک‌کریستال و پلی‌کریستال چیست؟
+            </div>
+            
+            <p class="content">تک‌کریستال:</p>
+            <p class="content">ماده‌ای که تمام اتم‌های یک چیدمانی و نظم یکسان دارند و مرز دانه ندارد.</p>
+            
+            <p class="content">پلی‌کریستال:</p>
+            <p class="content">از دانه‌های متعدد با چیدمان‌های متفاوت تشکیل شده و مرز دانه دارد.</p>
+            
+            <p class="content">مرز دانه:</p>
+            <p class="content">محل تلاقی دو دانه با چیدمان‌های متفاوت - جلوی حرکت نابجایی را می‌گیرد.</p>
+            
+            <p class="important-note">نکته: دانه ریز → مرز دانه بیشتر → مقاومت بیشتر = استحکام بیشتر.</p>
+            
+            <p class="important-note">حبابه آخر <strong>هیچ شما التقاط بین</strong> - کاهش شد.</p>
+            
+            <div class="question-box">
+                سوال ۵ - ویژگی ساختار کریستالی، رمه‌دالی و FCC را بیان کنید.
+            </div>
+            
+            <p class="content">سوال واجد سیستم‌های کریستالی:</p>
+            <p class="sub-item"><strong>رمه‌دال (بازپرامش‌های شبکه):</strong></p>
+            <p class="content" style="padding-right: 30px;">می‌تواند: سه طول a، b و c و سه زاویه (α، β، γ). هر سیستم کریستالی مقادیر متفاوتی از این پارامترها دارد.</p>
+            <p class="example">ساختار کریستالی با پارامترهای تصادفی نمی‌تواند.</p>
+            
+            <p class="sub-item"><strong>ویژگی‌های ساختار FCC (مکعب مرکز چهره):</strong></p>
+            <ol class="ordered-list">
+                <li>تعداد اتم در سلول واحد: ۴</li>
+                <li>مختصات: ۸ × (۱/۸) + ۶ × (۱/۲) = ۴</li>
+                <li>ضریب بسته‌بندی اتمی: ۷۴٪ (بالاترین تراکم در بین ساختارهای مکعبی)</li>
+                <li>فضای خالی: ۲۶٪</li>
+                <li>تعداد همسایه نزدیک: ۱۲</li>
+            </ol>
+            
+            <p class="content">ترکیب بالا - شکل‌پذیری بیشتر، فلزات FCC مثل مس و طلا بسیار شکل‌پذیر و برای تولید سیم و ورق مناسب.</p>
+            
+            <p class="conclusion">نتیجه مهندسی:</p>
+            
+            <div class="question-box">
+                سوال ۶ - عیوب کریستالی را تشریح کنید.
+            </div>
+            
+            <p class="content">عیوب کریستالی:</p>
+            <p class="sub-item"><strong>۱- عیوب نقطه‌ای: در یک یا چند اتم رخ می‌دهد.</strong></p>
+            <ul style="padding-right: 25px; list-style: none;">
+                <li class="sub-item">- جای خالی (Vacancy): یک اتم از محل خود غایب است.</li>
+                <li class="sub-item">- اتم بین‌نشین: اتم اضافی در فضای بین اتم‌ها قرار می‌گیرد.</li>
+                <li class="sub-item">- اتم ناخالصی: اتم عنصر دیگری جایگزین اتم اصلی می‌شود.</li>
+            </ul>
+        </div>
+        
+        <!-- صفحه ۳ -->
+        <div class="page">
+            <div class="header-info">فربدن آقا ابراهیمی سامانی &nbsp;&nbsp;&nbsp; 40370204</div>
+            
+            <p class="sub-item"><strong>۲- عیوب خطی (نابجایی): در امتداد یک خط در شبکه کریستالی رخ می‌دهد.</strong></p>
+            <ul style="padding-right: 25px; list-style: none;">
+                <li class="sub-item">- نابجایی لبه‌ای: یک نیمه‌صفحه اضافی بین اتم‌ها وجود دارد.</li>
+                <li class="sub-item">- نابجایی پیچشی: اتم‌ها به صورت مارپیچ جابجا شده‌اند.</li>
+                <li class="sub-item">- نابجایی مخلوط: ترکیبی از نابجایی لبه و پیچشی</li>
+            </ul>
+            
+            <p class="content"><strong>مهم:</strong> نابجایی‌های عامل اصلی تغییر شکل پلاستیک هستند. هرچه بیشتر باشد حرکت سخت‌تر = استحکام بیشتر.</p>
+            
+            <p class="sub-item"><strong>۳- عیوب سطحی: در امتداد یک سطح رخ می‌دهد.</strong></p>
+            <ul style="padding-right: 25px; list-style: none;">
+                <li class="sub-item">- مرز دانه: محل تلاقی دو دانه با چیدمانی متفاوت - مانع حرکت نابجایی می‌شود.</li>
+                <li class="sub-item">- ترک‌ها: راه ریز = استحکام بیشتر.</li>
+            </ul>
+            
+            <p class="important-note">نابجایی در استحکام در فلزات خیلی می‌تواند - اضافه شد.</p>
+            
+            <div class="question-box">
+                سوال ۷ - پلی‌مورفیسم چیست؟
+            </div>
+            
+            <p class="content">ساختار کریستالی:</p>
+            <p class="content">پلی‌مورفیسم: توانایی یک ماده برای وجود در بیش از یک ساختار کریستالی بدون تغییر ترکیب شیمیایی.</p>
+            
+            <p class="sub-item"><strong>مثال مهم: آهن</strong></p>
+            <ul style="padding-right: 25px; list-style: none;">
+                <li class="sub-item">- زیر ۹۱۲ درجه سانتیگراد: ساختار BCC (آهن آلفا)</li>
+                <li class="sub-item">- بین ۹۱۲ تا ۱۳۹۴ درجه سانتیگراد: ساختار FCC (آهن گاما / آستنیت)</li>
+                <li class="sub-item">- بالای ۱۳۹۴ درجه سانتیگراد: ساختار BCC (آهن دلتا)</li>
+            </ul>
+            
+            <p class="sub-item"><strong>مثال دیگر: کربن</strong></p>
+            <p class="content" style="padding-right: 30px;">گرافیت و الماس هر دو کربن خالصند ولی ساختار متفاوت دارند.</p>
+            
+            <p class="important-note">اهمیت: اساس عملیات حرارتی فولاد است - تغییر دما = تغییر ساختار = تغییر خواص.</p>
+            
+            <p class="important-note">دماهای تغییر <strong>هیچ اتم هیچ</strong> - اضافه شد.</p>
+            
+            <div class="question-box">
+                سوال ۸ - معیار طراحی در مهندسی استحکام تسلیم است یا استحکام نهایی، چرا؟
+            </div>
+            
+            <p class="content">طراحی مهندسی شکست:</p>
+            <p class="sub-item"><strong>معیار طراحی: استحکام تسلیم (Yield Strength)</strong></p>
+            <p class="content" style="padding-right: 30px;">قطعه دیگر به شکل اولیه برنمی‌گردد. پس سازه از نظر عملکردی شکست خورده است، حتی اگر هنوز نشکسته باشد. دلیل: چون بعد از استحکام تسلیم، تغییر فرم پلاستیک (دائمی) رخ می‌دهد و دیگر قطعه قابل تغییر شکل دائمی داشته و غیرقابل استفاده شده است.</p>
+            
+            <p class="important-note">اما <strong>استحکام کشش نهایی</strong> معیار طراحی نیست چون:</p>
+            <p class="content" style="padding-right: 30px;">بعد از تسلیم شدن و شکستن رخ می‌دهد - یعنی قطعه قابل تغییر شکل دائمی داشته و غیرقابل استفاده شده است.</p>
+            
+            <p class="sub-item"><strong>نتیجه:</strong></p>
+            <p class="formula" style="display:block; text-align:center;">سازه تحت نیروی استاتیک: معیار طراحی = استحکام تسلیم</p>
+            <p class="formula" style="display:block; text-align:center;">سازه تحت نیروی دینامیک: معیار طراحی = استحکام تسلیم + چغرمگی</p>
+        </div>
+        
+        <!-- صفحه ۴ -->
+        <div class="page">
+            <div class="header-info">فربدن آقا ابراهیمی سامانی &nbsp;&nbsp;&nbsp; 40370204</div>
+            
+            <div class="question-box">
+                سوال ۹ - اگر در حین فرایند انجماد مرزفولوژی نامناسب ایجاد گردد، چه عملیات حرارتی رقم می‌خورد؟
+            </div>
+            
+            <p class="content">عملیات حرارتی:</p>
+            <p class="sub-item"><strong>عملیات حرارتی همگن‌سازی (Homogenization)</strong></p>
+            <p class="content" style="padding-right: 30px;">این پدیده به دو شکل رخ می‌دهد:</p>
+            
+            <p class="sub-item"><strong>۱- جداش (Segregation):</strong></p>
+            <p class="content" style="padding-right: 30px;">شیمیایی غیریکنواخت است. مغز دانه از عنصر دامی غنی بالا و مرز دانه از عنصر با نقطه ذوب پایین غنی است.</p>
+            
+            <p class="sub-item"><strong>۲- مضره‌بینی (Coring):</strong></p>
+            <p class="content" style="padding-right: 30px;">دانه‌ها شکل سوزنی (دندریتی) دارند.</p>
+            
+            <p class="content">دمای عملیات: ۱۰۰ تا ۲۰۰ درجه سانتیگراد</p>
+            <p class="important-note">تاثیر این دو پدیده: <strong>کاهش مقاومت به خوردگی و چغرمگی</strong></p>
+            
+            <div class="question-box">
+                سوال ۱۰ - عملیات حرارتی آنیلینگ و مارتمپرینگ را با ترسیم فرایند تشریح کنید.
+            </div>
+            
+            <p class="content">عملیات حرارتی:</p>
+            <p class="sub-item"><strong>مارتنزیت (محصول): مارتنزیت تشکیل شود:</strong></p>
+            <p class="content" style="padding-right: 30px;">سرد کردن سریع از دمای A1 تا بالای MS (زیر زمین)</p>
+            <p class="content" style="padding-right: 30px;">کوئنچ در همین دما اما تا یک‌دمای در سطح و مغز</p>
+            <p class="content" style="padding-right: 30px;">سرد کردن تا Mf</p>
+            <p class="content" style="padding-right: 30px;">تمپر کردن (بالا بردن دما)</p>
+            <p class="important-note">محصول نهایی: مارتنزیت تمپر شده</p>
+            
+            <p class="sub-item"><strong>آنیلینگ (محصول):</strong></p>
+            <p class="content" style="padding-right: 30px;">سرد کردن سریع از دمای A1 تا بالای Ms و Bs (بالای)</p>
+            <p class="content" style="padding-right: 30px;">نگهداری طولانی در همین دما تا تشکیل کامل بینیت</p>
+            <p class="content" style="padding-right: 30px;">سرد کردن به دمای محیط</p>
+            <p class="important-note">محصول نهایی: بینیت</p>
+            
+            <p class="content"><strong>خط دمای مرجع دما در نمودار بالا به پایین:</strong> <span class="formula">A1 > Bs > Ms > Mf</span></p>
+            
+            <div class="congrats-box">
+                <span class="emoji">🎉</span>
+                استاد خسته نباشید! 🙏
+            </div>
+            
+            <p class="signature">با احترام، فربدن آقا ابراهیمی سامانی</p>
+        </div>
+        
+    </div>
+</body>
+</html>
